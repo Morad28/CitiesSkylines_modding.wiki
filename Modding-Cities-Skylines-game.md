@@ -1,13 +1,13 @@
 # Summary
-* [Get Started](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#get-started)
-  * [Useful Links](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#useful-links)
-  * [Visual Studio Setup](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#visual-studio-setup)
-  * [Write a simple Mod](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#write-a-simple-mod)
-* [Using ModTools for reverse engineering](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#using-modtools-for-reverse-engineering)
-* [Parameters for data collection](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#parameters-for-data-collection)
+* [Get Started](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#get-started)
+  * [Useful Links](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#useful-links)
+  * [Visual Studio Setup](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#visual-studio-setup)
+  * [Write a simple Mod](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#write-a-simple-mod)
+* [Using ModTools for reverse engineering]https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#using-modtools-for-reverse-engineering)
+* [Parameters for data collection](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#parameters-for-data-collection)
 
 # Get started
-[Back to summary](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#summary)
+[Back to summary]https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#summary)
 ## Useful links
 * [CSL Modding page ](https://cslmodding.info/)
 * [Modding API - Cities: Skylines](https://skylines.paradoxwikis.com/Modding_API#Official_Modding_API)
