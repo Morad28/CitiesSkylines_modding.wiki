@@ -7,7 +7,7 @@
 * [Parameters for data collection](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#parameters-for-data-collection)
 
 # Get started
-[Back to summary]https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#summary)
+[Back to summary](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#summary)
 ## Useful links
 * [CSL Modding page ](https://cslmodding.info/)
 * [Modding API - Cities: Skylines](https://skylines.paradoxwikis.com/Modding_API#Official_Modding_API)
@@ -89,7 +89,7 @@ and **paste**
 * Toggle the button On/Off to activate or desactivate the mod (the mod does nothing yet).
 
 # Using ModTools for reverse engineering 
-[Back to summary](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#summary)
+[Back to summary](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#summary)
 * ModTools is a Mod for Cities: Skylines [Steam ModTools: For more info](https://steamcommunity.com/sharedfiles/filedetails/?id=450877484)
 
 * By clicking the arrow on top right corner, the objects explorer will be enabled. By hoovering with the mouse on an object, its ID and asset name can be seen. It works for cars, buildings, roads, pedestrians...
@@ -117,7 +117,7 @@ and **paste**
 [[Images/CSLmodtool7.png]]
 
 # Parameters for data collection
-[Back to summary](https://gits-15.sys.kth.se/AD-EYE/AD-EYE_Core/wiki/Modding-Cities-Skylines-game#summary)
+[Back to summary](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game#summary)y)
 * There are four parameters displayed here:
 
 
