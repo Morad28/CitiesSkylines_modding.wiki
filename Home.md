@@ -1,3 +1,4 @@
-Welcome to the CitiesSkylines_Morad wiki!
+## Modding Cities: Skylines
 
-[Modding Cities Skylines game](https://gits-15.sys.kth.se/morabt/CitiesSkylines_Morad/wiki/Modding-Cities-Skylines-game#summary)
+Link to wiki page to a little tutorial on how to mod Cities: Skylines.
+[Modding Cities Skylines game](https://github.com/Morad28/CitiesSkylines_modding/wiki/Modding-Cities-Skylines-game)
